@@ -30,14 +30,15 @@ with Windows 11 and recent Windows 10 updates (the installer adds it when it is 
 - **Clipboard first**: the capture is copied as an image and as a file, ready to paste into a
   document, a chat or a folder.
 - **Annotate**: arrows, shapes, text, callouts, highlighter, numbered steps, blur, spotlight,
-  crop, pen, stamps and image effects.
+  crop, pen, stamps and image effects. Hold a key while drawing for a rectangle, a line, an
+  ellipse or an arrow.
 - **Boards**: an infinite canvas to explain with shapes, arrows, connectors, sticky notes and
   pictures, with 36 board themes, a clean or hand-drawn look and alignment guides. Frame a board
   into pages, present them as a slideshow, or export them to PDF and PowerPoint.
 - **Present**: zoom into your screen (`Ctrl+1`), draw on it with pen, highlighter, arrows,
   shapes, text, blur, a laser pointer or a spotlight (`Ctrl+2`), show a break timer (`Ctrl+3`)
   or keep working in live zoom (`Ctrl+4`). Everything shows in a screen share, and the annotated
-  screen can be kept in the library.
+  screens are kept in the library's Presentations tab.
 - **Retouch**: crop, magic wand and eraser; open any picture file as a capture.
 - **Record**: a region, a window or the whole screen, with the microphone, the system sound and
   the camera. Every click becomes a numbered step screenshot. MP4 or GIF.
